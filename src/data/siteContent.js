@@ -78,11 +78,6 @@ export const workGallery = [
     caption: "Seguimiento de infraestructura lineal.",
   },
   {
-    src: "/images/inspeccion_pozo_1.jpeg",
-    title: "Inspección · pozo",
-    caption: "Acceso seguro a estructuras de difícil alcance.",
-  },
-  {
     src: "/images/inspeccion_pozo_gas.jpeg",
     title: "Inspección · pozo y gas",
     caption: "Documentación en entornos sensibles.",
