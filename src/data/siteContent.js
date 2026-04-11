@@ -15,10 +15,83 @@ export const brand = {
 export const navLinks = [
   { href: "#valor", label: "Valor" },
   { href: "#servicios", label: "Servicios" },
+  { href: "#trabajos", label: "Trabajos" },
   { href: "#industrias", label: "Industrias" },
   { href: "#casos", label: "Casos" },
   { href: "#proceso", label: "Proceso" },
   { href: "#contacto", label: "Contacto" },
+];
+
+/**
+ * Imágenes reales en /public/images/: el nombre de archivo describe el tipo de trabajo.
+ * `src` debe coincidir exactamente con el archivo (mayúsculas/minúsculas).
+ */
+export const workGallery = [
+  {
+    src: "/images/mapeo_3d_cantera.jpeg",
+    title: "Mapeo 3D · cantera",
+    caption: "Modelo topográfico para volumetría y seguimiento de frente.",
+  },
+  {
+    src: "/images/mapeo_3d_cantera_02.jpeg",
+    title: "Fotogrametría · extracción",
+    caption: "Reconstrucción 3D del terreno para obra y minería.",
+  },
+  {
+    src: "/images/Inspeccion_linea_altatension.jpeg",
+    title: "Inspección · línea de alta tensión",
+    caption: "Relevamiento aéreo de infraestructura eléctrica.",
+  },
+  {
+    src: "/images/inspeccion_torretelecomunicaciones_01.jpeg",
+    title: "Inspección · torre de telecomunicaciones",
+    caption: "Documentación visual para mantenimiento y priorización.",
+  },
+  {
+    src: "/images/inspeccion_torretelecomunicaciones_02.jpeg",
+    title: "Torres y radiantes",
+    caption: "Acercamiento controlado sin exposición innecesaria en altura.",
+  },
+  {
+    src: "/images/inspeccion_termica_panel_solar_02.jpeg",
+    title: "Inspección térmica · parque solar",
+    caption: "Detección de anomalías térmicas en módulos fotovoltaicos.",
+  },
+  {
+    src: "/images/inspeccion_termica_panel_solar_03.jpeg",
+    title: "Termografía · fotovoltaico",
+    caption: "Priorización de intervención por puntos calientes.",
+  },
+  {
+    src: "/images/inspeccion_termica_01.jpeg",
+    title: "Inspección térmica",
+    caption: "Diagnóstico por firma térmica en activos industriales.",
+  },
+  {
+    src: "/images/inspeccion_termica_04.jpeg",
+    title: "Inspección térmica · instalación",
+    caption: "Registro repetible para auditoría y mantenimiento.",
+  },
+  {
+    src: "/images/inspeccion_termica_ducto.jpeg",
+    title: "Inspección térmica · ducto",
+    caption: "Seguimiento de infraestructura lineal.",
+  },
+  {
+    src: "/images/inspeccion_pozo_1.jpeg",
+    title: "Inspección · pozo",
+    caption: "Acceso seguro a estructuras de difícil alcance.",
+  },
+  {
+    src: "/images/inspeccion_pozo_gas.jpeg",
+    title: "Inspección · pozo y gas",
+    caption: "Documentación en entornos sensibles.",
+  },
+  {
+    src: "/images/inspeccion_pozo_chimenea.jpeg",
+    title: "Inspección · pozo / chimenea",
+    caption: "Visual detallada para ingeniería y HSE.",
+  },
 ];
 
 export const heroContent = {
