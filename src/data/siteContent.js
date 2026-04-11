@@ -6,10 +6,10 @@ export const brand = {
   slogan: "Soluciones aéreas inteligentes",
   tagline: "Inteligencia territorial para ejecutar con números, no con supuestos.",
   logoUrl: "/DroneAr-logo.jpeg",
-  email: "contacto@dronear.com",
-  phoneDisplay: "+54 9 11 0000-0000",
-  whatsappE164: "5491100000000",
-  address: "Buenos Aires, Argentina · Cobertura nacional",
+  email: "contacto@drone-ar.com.ar",
+  phoneDisplay: "+54 9 351 343-5628",
+  whatsappE164: "5493513435628",
+  address: "Cordoba, Argentina · Cobertura nacional",
 };
 
 export const navLinks = [
