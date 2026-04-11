@@ -4,6 +4,7 @@ import ProblemSolution from "./components/ProblemSolution.jsx";
 import Services from "./components/Services.jsx";
 import Industries from "./components/Industries.jsx";
 import CaseStudies from "./components/CaseStudies.jsx";
+import WorkGallery from "./components/WorkGallery.jsx";
 import Differentials from "./components/Differentials.jsx";
 import Process from "./components/Process.jsx";
 import CtaBanner from "./components/CtaBanner.jsx";
@@ -18,6 +19,7 @@ import {
   serviceBlocks,
   industries,
   caseStudies,
+  workGallery,
   differentials,
   processSteps,
   ctaStrong,
@@ -48,6 +50,7 @@ export default function App() {
           solutions={problemSolution.solutions}
         />
         <Services blocks={serviceBlocks} />
+        <WorkGallery items={workGallery} />
         <Industries industries={industries} />
         <CaseStudies cases={caseStudies} />
         <Differentials items={differentials} />
