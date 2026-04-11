@@ -31,8 +31,8 @@ export default function App() {
   const whatsappHref = `https://wa.me/${brand.whatsappE164}?text=${waText}`;
 
   return (
-    <div className="min-h-screen bg-night-950">
-      <Header brandName={brand.name} links={navLinks} />
+    <div className="min-h-screen bg-slate-50">
+      <Header brandName={brand.name} logoUrl={brand.logoUrl} links={navLinks} />
       <main>
         <Hero
           eyebrow={heroContent.eyebrow}
@@ -62,6 +62,8 @@ export default function App() {
       </main>
       <Footer
         brandName={brand.name}
+        slogan={brand.slogan}
+        logoUrl={brand.logoUrl}
         address={brand.address}
         email={brand.email}
         social={footerLinks.social}

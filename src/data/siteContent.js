@@ -1,9 +1,12 @@
 /** Contenido centralizado para props y mantenimiento */
 
 export const brand = {
-  name: "Criterio Aéreo",
+  name: "DroneAr",
+  /** Texto del isologotipo (slogan bajo la marca) */
+  slogan: "Soluciones aéreas inteligentes",
   tagline: "Inteligencia territorial para ejecutar con números, no con supuestos.",
-  email: "contacto@criterioaereo.com",
+  logoUrl: "/DroneAr-logo.jpeg",
+  email: "contacto@dronear.com",
   phoneDisplay: "+54 9 11 0000-0000",
   whatsappE164: "5491100000000",
   address: "Buenos Aires, Argentina · Cobertura nacional",

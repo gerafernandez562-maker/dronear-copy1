@@ -22,7 +22,7 @@
   }
 
   ::selection {
-    @apply bg-accent-blue/30 text-white;
+    @apply bg-brand-sky/25 text-brand-navy-deep;
   }
 }
 
@@ -36,6 +36,6 @@
   }
 
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-cyan via-accent-blue to-accent-green;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-navy to-brand-sky;
   }
 }

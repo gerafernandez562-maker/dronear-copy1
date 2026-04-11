@@ -4,18 +4,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        night: {
-          950: "#05080f",
-          900: "#0a0f1a",
-          850: "#0d1424",
-          800: "#111b2e",
-          700: "#1a2740",
-        },
-        accent: {
-          blue: "#2d7ff9",
-          cyan: "#22d3ee",
-          green: "#34d399",
-          mint: "#6ee7b7",
+        brand: {
+          navy: "#0f3557",
+          "navy-deep": "#0a2844",
+          sky: "#1cb0e7",
+          "sky-dark": "#0f9ad1",
+          "sky-soft": "#e0f4fc",
+          mist: "#f1f5f9",
+          line: "#e2e8f0",
+          "cool-gray": "#94a3b8",
         },
       },
       fontFamily: {
@@ -35,10 +32,8 @@ export default {
         ],
       },
       backgroundImage: {
-        "grid-fade":
-          "linear-gradient(to bottom, rgba(5,8,15,0.2), rgba(5,8,15,0.95)), radial-gradient(ellipse 80% 50% at 50% -20%, rgba(45,127,249,0.25), transparent)",
         "hero-mesh":
-          "radial-gradient(circle at 20% 30%, rgba(45,127,249,0.15) 0%, transparent 45%), radial-gradient(circle at 80% 20%, rgba(52,211,153,0.12) 0%, transparent 40%), radial-gradient(circle at 50% 80%, rgba(34,211,238,0.08) 0%, transparent 50%)",
+          "radial-gradient(circle at 18% 22%, rgba(28,176,231,0.14) 0%, transparent 42%), radial-gradient(circle at 82% 18%, rgba(15,53,87,0.08) 0%, transparent 40%), radial-gradient(circle at 50% 100%, rgba(148,163,184,0.12) 0%, transparent 45%)",
       },
       animation: {
         "float-slow": "float 8s ease-in-out infinite",
@@ -50,8 +45,8 @@ export default {
           "50%": { transform: "translateY(-12px)" },
         },
         pulseSoft: {
-          "0%, 100%": { opacity: "0.4" },
-          "50%": { opacity: "0.8" },
+          "0%, 100%": { opacity: "0.5" },
+          "50%": { opacity: "1" },
         },
       },
     },

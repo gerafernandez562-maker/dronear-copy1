@@ -40,10 +40,10 @@ export default function Contact({ email, phoneDisplay, whatsappE164 }) {
   return (
     <section id="contacto" ref={ref} className={`reveal scroll-mt-24 ${visible ? "reveal-visible" : ""}`}>
       <div className="mx-auto max-w-6xl px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="grid gap-10 rounded-3xl border border-white/10 bg-night-900/40 p-6 sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-12">
+        <div className="grid gap-10 rounded-3xl border border-brand-line bg-white p-6 shadow-lg sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-12">
           <div className="lg:col-span-5">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-white">Contacto</h2>
-            <p className="mt-3 text-slate-400">
+            <h2 className="font-display text-3xl font-bold tracking-tight text-brand-navy">Contacto</h2>
+            <p className="mt-3 text-slate-600">
               Dejá datos concretos: rubro, superficie o activo, y qué decisión necesitás tomar. Respondemos con
               alcance, formato de entrega y orden de magnitud de inversión.
             </p>
@@ -51,18 +51,18 @@ export default function Contact({ email, phoneDisplay, whatsappE164 }) {
             <div className="mt-8 space-y-4">
               <a
                 href={`mailto:${email}`}
-                className="flex items-center gap-3 rounded-xl border border-white/10 bg-night-950/50 px-4 py-3 text-sm text-slate-200 transition hover:border-accent-blue/40"
+                className="flex items-center gap-3 rounded-xl border border-brand-line bg-slate-50 px-4 py-3 text-sm text-brand-navy transition hover:border-brand-sky/50 hover:bg-brand-sky-soft/50"
               >
-                <IconMail className="h-5 w-5 text-accent-blue" />
+                <IconMail className="h-5 w-5 shrink-0 text-brand-sky" />
                 <span>{email}</span>
               </a>
-              <p className="flex items-center gap-3 rounded-xl border border-white/10 bg-night-950/50 px-4 py-3 text-sm text-slate-400">
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent-green/15 text-accent-green">
+              <p className="flex items-center gap-3 rounded-xl border border-brand-line bg-slate-50 px-4 py-3 text-sm text-slate-600">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
                   <IconWhatsApp className="h-5 w-5" />
                 </span>
                 <span>
                   WhatsApp:{" "}
-                  <a className="text-white underline-offset-2 hover:underline" href={whatsappHref}>
+                  <a className="font-medium text-brand-navy underline-offset-2 hover:underline" href={whatsappHref}>
                     {phoneDisplay}
                   </a>
                 </span>
@@ -74,52 +74,52 @@ export default function Contact({ email, phoneDisplay, whatsappE164 }) {
             <form onSubmit={handleSubmit} className="space-y-4" noValidate>
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-sm">
-                  <span className="text-slate-400">Nombre y apellido</span>
+                  <span className="text-slate-600">Nombre y apellido</span>
                   <input
                     name="nombre"
                     type="text"
                     autoComplete="name"
-                    className="mt-1.5 w-full rounded-xl border border-white/10 bg-night-950 px-4 py-3 text-white outline-none ring-accent-blue/40 transition placeholder:text-slate-600 focus:border-accent-blue/50 focus:ring-2"
+                    className="mt-1.5 w-full rounded-xl border border-brand-line bg-white px-4 py-3 text-brand-navy outline-none ring-brand-sky/30 transition placeholder:text-slate-400 focus:border-brand-sky focus:ring-2"
                     placeholder="María Pérez"
                   />
                 </label>
                 <label className="block text-sm">
-                  <span className="text-slate-400">Empresa / organismo</span>
+                  <span className="text-slate-600">Empresa / organismo</span>
                   <input
                     name="empresa"
                     type="text"
                     autoComplete="organization"
-                    className="mt-1.5 w-full rounded-xl border border-white/10 bg-night-950 px-4 py-3 text-white outline-none ring-accent-blue/40 transition placeholder:text-slate-600 focus:border-accent-blue/50 focus:ring-2"
+                    className="mt-1.5 w-full rounded-xl border border-brand-line bg-white px-4 py-3 text-brand-navy outline-none ring-brand-sky/30 transition placeholder:text-slate-400 focus:border-brand-sky focus:ring-2"
                     placeholder="SA, municipio, cooperativa…"
                   />
                 </label>
               </div>
               <label className="block text-sm">
-                <span className="text-slate-400">Email corporativo</span>
+                <span className="text-slate-600">Email corporativo</span>
                 <input
                   name="email"
                   type="email"
                   autoComplete="email"
-                  className="mt-1.5 w-full rounded-xl border border-white/10 bg-night-950 px-4 py-3 text-white outline-none ring-accent-blue/40 transition placeholder:text-slate-600 focus:border-accent-blue/50 focus:ring-2"
+                  className="mt-1.5 w-full rounded-xl border border-brand-line bg-white px-4 py-3 text-brand-navy outline-none ring-brand-sky/30 transition placeholder:text-slate-400 focus:border-brand-sky focus:ring-2"
                   placeholder="nombre@empresa.com"
                 />
               </label>
               <label className="block text-sm">
-                <span className="text-slate-400">Mensaje</span>
+                <span className="text-slate-600">Mensaje</span>
                 <textarea
                   name="mensaje"
                   rows={4}
-                  className="mt-1.5 w-full resize-y rounded-xl border border-white/10 bg-night-950 px-4 py-3 text-white outline-none ring-accent-blue/40 transition placeholder:text-slate-600 focus:border-accent-blue/50 focus:ring-2"
+                  className="mt-1.5 w-full resize-y rounded-xl border border-brand-line bg-white px-4 py-3 text-brand-navy outline-none ring-brand-sky/30 transition placeholder:text-slate-400 focus:border-brand-sky focus:ring-2"
                   placeholder="Ej.: necesitamos volumetría mensual de pilas + control de desvío de plataforma en obra X."
                 />
               </label>
 
-              {status && <p className="text-sm text-accent-mint">{status}</p>}
+              {status && <p className="text-sm font-medium text-brand-sky-dark">{status}</p>}
 
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <button
                   type="submit"
-                  className="inline-flex flex-1 items-center justify-center rounded-full bg-gradient-to-r from-accent-blue to-accent-green px-8 py-3.5 text-sm font-semibold text-night-950 transition hover:brightness-110 sm:flex-none"
+                  className="inline-flex flex-1 items-center justify-center rounded-full bg-brand-navy px-8 py-3.5 text-sm font-semibold text-white transition hover:bg-brand-navy-deep sm:flex-none"
                 >
                   Enviar por email
                 </button>
@@ -127,9 +127,9 @@ export default function Contact({ email, phoneDisplay, whatsappE164 }) {
                   href={whatsappHref}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-accent-green/40 bg-accent-green/10 px-8 py-3.5 text-sm font-semibold text-accent-mint transition hover:bg-accent-green/15 sm:flex-none"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border-2 border-brand-sky bg-brand-sky-soft px-8 py-3.5 text-sm font-semibold text-brand-navy transition hover:bg-white sm:flex-none"
                 >
-                  <IconWhatsApp className="h-5 w-5" />
+                  <IconWhatsApp className="h-5 w-5 text-emerald-600" />
                   Abrir WhatsApp
                 </a>
               </div>

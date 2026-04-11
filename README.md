@@ -1,6 +1,6 @@
-# Criterio Aéreo — landing estática (React + Vite)
+# DroneAr — landing estática (React + Vite)
 
-Onepage B2B para servicios de inteligencia territorial y monitoreo con drones, con foco en **información accionable** (sin venta de equipos).
+Onepage B2B para servicios de inteligencia territorial y monitoreo con drones, con foco en **información accionable** (sin venta de equipos). Marca y paleta alineadas al logo institucional (tema claro).
 
 ## Estructura de carpetas
 
@@ -14,6 +14,7 @@ dronear/
 ├── README.md
 ├── .gitignore
 ├── public/
+│   ├── DroneAr-logo.jpeg
 │   └── favicon.svg
 └── src/
     ├── main.jsx
@@ -72,7 +73,7 @@ La carpeta `dist/` contiene HTML/CSS/JS estáticos listos para subir a **Vercel*
 
 ## Personalización rápida
 
-- Marca, contacto y WhatsApp: `src/data/siteContent.js` (`brand`, `footerLinks`).
+- Marca, logo (`logoUrl`), slogan, contacto y WhatsApp: `src/data/siteContent.js` (`brand`, `footerLinks`).
 - Secciones y copy: mismos objetos exportados en `siteContent.js`.
 - Estilos y colores: `tailwind.config.js` y `src/index.css`.
 
