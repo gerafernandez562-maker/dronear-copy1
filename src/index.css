@@ -24,6 +24,10 @@
   ::selection {
     @apply bg-brand-sky/25 text-brand-navy-deep;
   }
+
+  body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9eef5 100%) !important;
+}
 }
 
 @layer utilities {
